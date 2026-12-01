@@ -1,14 +1,14 @@
-# 🌸 Anime Portfolio - Kawaii Developer Profile ✨
+# Anime Portfolio - Kawaii Developer Profile
 
 A super kawaii anime-inspired portfolio with Japanese aesthetics, vibrant colors, and otaku-friendly features!
 
-## 📁 Files / ファイル
+## Files / ファイル
 
 - **`index.html`** - Main HTML with anime theming
 - **`styles.css`** - Kawaii CSS with anime colors and animations  
 - **`script.js`** - Interactive JavaScript with anime effects
 
-## ✨ Kawaii Features / かわいい機能
+## Kawaii Features / かわいい機能
 
 🎨 **Anime Aesthetics**
 - Kawaii pink/purple color palette
@@ -34,14 +34,14 @@ A super kawaii anime-inspired portfolio with Japanese aesthetics, vibrant colors
 - Japanese typography
 - Mobile-responsive kawaii design
 
-## 🚀 Quick Start / クイックスタート
+## Quick Start / クイックスタート
 
 1. **Download all 3 files** to the same folder
 2. **Open `index.html`** in your browser
 3. **Customize with your info** and make it yours!
 4. **Try the Konami code**: ↑↑↓↓←→←→ for a surprise!
 
-## 🎨 Customization / カスタマイズ
+## Customization / カスタマイズ
 
 ### Update Your Anime Profile
 Edit `index.html` to change:
@@ -71,7 +71,7 @@ Extend `script.js` to add:
 - Custom kawaii animations
 - Anime API integrations
 
-## 🌸 Color Themes / カラーテーマ
+## Color Themes / カラーテーマ
 
 ### Light Mode (Kawaii Theme)
 - Background: Soft pinks and whites
@@ -85,21 +85,21 @@ Extend `script.js` to add:
 - Text: Bright kawaii colors
 - Accents: Neon pinks and electric blues
 
-## 🎮 Easter Eggs / イースターエッグ
+## Easter Eggs / イースターエッグ
 
 1. **Konami Code**: ↑↑↓↓←→←→ for rainbow effects!
 2. **Theme Toggle**: Click for kawaii notifications
 3. **Card Hovers**: Bouncy animations everywhere
 4. **Mobile Gestures**: Touch-friendly interactions
 
-## 📱 Mobile Kawaii / モバイル対応
+## Mobile Kawaii / モバイル対応
 
 - Touch-optimized buttons with haptic feedback
 - Swipe-friendly card layouts  
 - Responsive Japanese typography
 - Mobile-first kawaii design
 
-## 🌟 Anime Inspirations / アニメインスピレーション
+## Anime Inspirations / アニメインスピレーション
 
 This design draws inspiration from:
 - Modern anime UI aesthetics
@@ -108,7 +108,7 @@ This design draws inspiration from:
 - Mobile game interfaces
 - Vaporwave/synthwave aesthetics
 
-## 🛠️ Tech Stack / 技術スタック
+## Tech Stack / 技術スタック
 
 - **HTML5**: Semantic markup with Japanese text
 - **CSS3**: Modern animations and kawaii effects
@@ -117,7 +117,7 @@ This design draws inspiration from:
 - **Lucide Icons**: Clean iconography
 - **CSS Grid/Flexbox**: Responsive kawaii layouts
 
-## 🌈 Browser Support / ブラウザサポート
+## Browser Support / ブラウザサポート
 
 ✅ Chrome 60+ (Best experience)  
 ✅ Firefox 55+  
@@ -125,17 +125,15 @@ This design draws inspiration from:
 ✅ Edge 79+  
 📱 Mobile browsers (iOS/Android)
 
-## 📝 License / ライセンス
+## License / ライセンス
 
 MIT License - Feel free to use and make it even more kawaii!
 
 ---
 
-**Made with ❤️, コーヒー, and lots of アニメ!**
-
 *Perfect for anime lovers, otaku developers, and anyone who wants a kawaii web presence! (◕‿◕)♡*
 
-### 🎯 Usage Tips / 使用のヒント
+### Usage Tips / 使用のヒント
 
 1. **Update anime list regularly** to keep it fresh
 2. **Add your real social handles** for networking
