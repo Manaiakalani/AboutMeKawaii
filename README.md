@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="Anime Portfolio logo" width="96" />
   <h1>Anime Portfolio - Kawaii Developer Profile</h1>
   <p><strong>A super kawaii anime-inspired portfolio with Japanese aesthetics, vibrant colors, and otaku-friendly features!</strong></p>
   <p>
