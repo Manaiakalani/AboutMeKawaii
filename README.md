@@ -8,6 +8,7 @@
     <a href="#tech-stack--技術スタック">Tech Stack</a> &middot;
     <a href="#license--ライセンス">License</a>
   </p>
+  <img src="docs/assets/hero.png" alt="Anime Portfolio screenshot" width="800" />
 </div>
 
 ## Files / ファイル
