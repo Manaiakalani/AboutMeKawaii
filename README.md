@@ -1,6 +1,13 @@
-# Anime Portfolio - Kawaii Developer Profile
-
-A super kawaii anime-inspired portfolio with Japanese aesthetics, vibrant colors, and otaku-friendly features!
+<div align="center">
+  <h1>Anime Portfolio - Kawaii Developer Profile</h1>
+  <p><strong>A super kawaii anime-inspired portfolio with Japanese aesthetics, vibrant colors, and otaku-friendly features!</strong></p>
+  <p>
+    <a href="#kawaii-features--かわいい機能">Kawaii Features</a> &middot;
+    <a href="#quick-start--クイックスタート">Quick Start</a> &middot;
+    <a href="#tech-stack--技術スタック">Tech Stack</a> &middot;
+    <a href="#license--ライセンス">License</a>
+  </p>
+</div>
 
 ## Files / ファイル
 
