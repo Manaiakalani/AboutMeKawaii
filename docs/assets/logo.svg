@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Anime Portfolio logo">
+<rect width="96" height="96" rx="22" fill="#FF9EC4"/>
+<g transform="translate(48 50)"><ellipse cx="0" cy="-15" rx="10" ry="15" transform="rotate(0)" fill="#FFFFFF"/><ellipse cx="0" cy="-15" rx="10" ry="15" transform="rotate(72)" fill="#FFFFFF"/><ellipse cx="0" cy="-15" rx="10" ry="15" transform="rotate(144)" fill="#FFFFFF"/><ellipse cx="0" cy="-15" rx="10" ry="15" transform="rotate(216)" fill="#FFFFFF"/><ellipse cx="0" cy="-15" rx="10" ry="15" transform="rotate(288)" fill="#FFFFFF"/><circle r="6" fill="#B65CFF"/></g>
+<g fill="#FFFFFF" opacity=".8"><ellipse cx="17" cy="20" rx="3" ry="4.5" transform="rotate(-30 17 20)"/><ellipse cx="80" cy="76" rx="3" ry="4.5" transform="rotate(25 80 76)"/><ellipse cx="78" cy="17" rx="2.2" ry="3.4" transform="rotate(40 78 17)"/></g>
+</svg>
